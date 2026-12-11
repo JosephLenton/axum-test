@@ -101,12 +101,13 @@ tokio-tungstenite = { version = "0.30.0", optional = true }
 reqwest = { version = "0.13.4", optional = true, features = ["cookies", "json", "stream", "multipart"] }
 
 # Actix Web
-actix-web = { version = "4.14.1", optional = true }
+actix-web = { version = "4.14.1", default-features = false, optional = true }
 
 # Old Json Diff
 assert-json-diff = { version = "2.0.2", optional = true }
 
 [dev-dependencies]
+actix-web = { version = "4.14.1", default-features = false, features = ["cookies", "macros"] }
 axum = { version = "0.8.9", features = ["multipart", "tokio", "ws"] }
 axum-extra = { version = "0.12.6", features = ["cookie", "typed-routing", "query"] }
 axum-msgpack = "0.5.0"

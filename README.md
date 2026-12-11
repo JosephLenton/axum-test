@@ -66,13 +66,13 @@ In both cases allowing you to run multiple servers, across multiple tests, all i
 
 ## ⚙️ Axum Compatibility
 
-The current version of Axum Test requires at least Axum v0.8.8.
+The current version of Axum Test requires at least Axum v0.8.9.
 
 Here is a list of compatability with prior versions:
 
 | Axum Version    | Axum Test Version |
 |-----------------|-------------------|
-| 0.8.9+ (latest) | 21.0.0 (latest)   |
+| 0.8.9+ (latest) | 21.1.0 (latest)   |
 | 0.8.9           | 20.1.0            |
 | 0.8.8           | 20.0.0            |
 | 0.8.8           | 19.0.0            |
@@ -88,14 +88,15 @@ Here is a list of compatability with prior versions:
 ## ⁉️ Actix Web Compatibility
 
 Yes. It works with Actix Web as well.
-The current version of Axum Test requires at least Actix Web v0.8.8.
+The current version of Axum Test requires at least Actix Web v4.14.1.
 
 Here is a list of compatability with prior versions:
 
 | Actix Web Version | Axum Test Version |
 |-------------------|-------------------|
-| 4.13.0+ (latest)  | 20.1.0 (latest)   |
-| 4.13.0.           | 20.0.0            |
+| 4.14.1+ (latest)  | 21.1.0 (latest)   |
+| 4.13.0            | 20.1.0            |
+| 4.13.0            | 20.0.0            |
 
 
 ## 📺 Examples
